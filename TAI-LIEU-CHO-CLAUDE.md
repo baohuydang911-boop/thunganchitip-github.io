@@ -92,8 +92,9 @@ Các ô tự nhập ở tab Cuối ca:
 
 - **Bill bình thường:** chọn loại, gõ bill (đã gồm tip nếu khách trả tip cùng loại), chọn tip, chọn thợ. DV = bill − tip.
 - **Chỉ có tip:** để trống ô bill. Dòng này không tính thêm số bill hay tele.
+- **Bill khuyến mãi 100%** (không thu tiền, vẫn tính tele): nhập ở khung riêng "Bill khuyến mãi 100%" (mã hóa đơn không bắt buộc, mỗi bill 1 lượt cắt). Không vào bảng bill và tip, nhưng **tính vào tổng số bill** và cộng vào tele. Báo cáo có dòng `— BILL KM 100%: n (mã, ...)`, và dòng SỐ BILL ghi thêm `+ KM: n`. Số bill dùng để so với số hóa đơn của phần mềm đã gồm bill KM.
 - **Chia tip nhiều thợ:** chọn nhiều tên. Trang chia theo nghìn đồng, ví dụ 50,000 chia 3 ra 17,000 + 17,000 + 16,000. Trong bảng bill, phần chia tip gộp thành một dòng.
-- **Tip khác loại với bill** (khách trả bill CK hoặc QT nhưng tip tiền mặt): chọn loại bill, gõ bill là phần khách trả theo loại bill (không cộng tip), rồi ở hàng **Tip trả bằng** chọn loại tip. Trang tách thành một bill và một dòng tip riêng.
+- **Tip khác loại với bill** (ví dụ bill 129 CK, tip 20 tiền mặt): chọn loại bill (CK), gõ **bill là tổng gồm cả tip** (129), chọn tip (20), rồi ở hàng **Tip trả bằng** chọn loại tip (TM). Bảng kiểm tra DV ghi CK: bill 109, DV 109 và TM: bill 20, tip 20. Tổng bill vẫn là 129. Tip ghi vào cột TM của thợ. Báo cáo ghi CHUYỂN KHOẢN 109 và TIỀN MẶT 20 (tip).
 - **Số lượt cắt:** mặc định 1 mỗi bill. Chọn 0 nếu bill không có cắt, 2 hoặc 3 nếu nhiều người cắt. Tele = tổng số lượt cắt.
 - **Bill tăng ca:** nhập mã hóa đơn ở khung riêng. Báo cáo ghi dòng riêng. Không ảnh hưởng số liệu khác.
 - **Chi phát sinh:** nhập nội dung và số tiền. Trừ vào tiền mặt trước khi chi tip.
@@ -127,6 +128,8 @@ Báo cáo bắt đầu bằng tên tiệm viết hoa và ngày (ví dụ `Q4 NG�
 ( CK: 12 + TM: 9 + QT: 6 )
 
 — TELE: 26
+
+— BILL KM 100%: 2 (HD01, HD02)   (chỉ hiện khi có bill KM)
 
 — BILL TĂNG CA: HD1191326        (chỉ hiện khi có mã)
 

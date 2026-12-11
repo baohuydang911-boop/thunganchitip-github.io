@@ -71,9 +71,10 @@ Nút cố định ở đáy: tab Nhập bill có **Thêm bill**, tab Cuối ca c
 
 ## 5. Các trường hợp đặc biệt
 
-- **Khách trả bill CK hoặc QT, tip tiền mặt:** chọn loại bill, gõ bill (phần khách trả theo loại bill), chọn tip, rồi ở hàng **Tip trả bằng** chọn TM. Trang tự tách thành một bill và một dòng tip TM cho đúng thợ.
+- **Tip khác loại với bill (ví dụ bill 129 CK, tip 20 tiền mặt):** chọn loại bill, gõ **bill là tổng gồm cả tip** (129), chọn tip (20), rồi ở hàng **Tip trả bằng** chọn TM. Trang ghi CK **109** (DV 109) và tip **20** ở cột TM (tiền mặt 20). Tổng bill vẫn là 129. Báo cáo ghi CHUYỂN KHOẢN 109 và TIỀN MẶT 20 (tip).
 - **Chia tip nhiều thợ:** chọn nhiều tên, trang chia theo nghìn đồng (50,000 chia 3 ra 17,000 + 17,000 + 16,000) và hiện dòng giải thích trước khi thêm. Trong bảng bill, phần chia tip gộp thành **một dòng** `Chia tip: tên số tiền · ...`, sửa và xóa theo cả nhóm.
 - **Chỉ có tip:** để trống ô bill. Dòng này không tính thêm số bill hay tele.
+- **Bill khuyến mãi 100% (không thu tiền, vẫn tính tele):** tab Nhập bill, khung **Bill khuyến mãi 100%**: gõ mã hóa đơn (không bắt buộc), bấm **Thêm bill KM**. Không vào bảng bill và tip, nhưng mỗi bill KM **tính vào tổng số bill** và 1 tele. Báo cáo có dòng `— BILL KM 100%` và dòng SỐ BILL ghi thêm `+ KM: n`.
 - **Bill không có cắt hoặc nhiều lượt cắt:** chọn số lượt cắt 0, 2 hoặc 3. 1 lượt cắt = 1 tele.
 - **Bill tăng ca:** nhập mã hóa đơn trong khung *Bill tăng ca*, báo cáo tự ghi dòng `— BILL TĂNG CA`.
 - **Chi phát sinh:** nhập nội dung và số tiền, báo cáo ghi `CHI nội dung: số tiền` trong khối TỔNG CHI.
@@ -95,7 +96,7 @@ Nút cố định ở đáy: tab Nhập bill có **Thêm bill**, tab Cuối ca c
 | TỔNG CHI | Tip đã chi (TM, CK, QT) + chi phát sinh |
 | QUỸ TM − TỔNG CHI | Bill TM − tổng chi |
 | THU CUỐI | Doanh thu trước thuế − bán hàng − hoa hồng DV − hoa hồng bán hàng |
-| Tele | Tổng số lượt cắt của các bill |
+| Tele | Tổng số lượt cắt của các bill, cộng bill KM 100% |
 | Đối chiếu tiền đếm | Tiền đếm − tiền két đầu ca, so với quỹ TM − tổng chi |
 
 Tip tiền mặt khách đưa được trả lại cho thợ từ tiền thu, nên không làm tăng quỹ TM.
