@@ -15,17 +15,21 @@ Mở `index.html` bằng trình duyệt, hoặc đăng lên GitHub Pages (xem b�
 Hướng dẫn chi tiết: [HUONG-DAN.md](HUONG-DAN.md).
 Tài liệu để dạy Claude hỗ trợ dùng trang: [TAI-LIEU-CHO-CLAUDE.md](TAI-LIEU-CHO-CLAUDE.md).
 
+## Cài như ứng dụng
+
+Có thể cài trang vào màn hình chính và dùng cả khi mất mạng: Android Chrome menu ⋮ chọn *Cài đặt ứng dụng*; iPhone Safari chọn *Chia sẻ, Thêm vào Màn hình chính*; máy tính Chrome bấm biểu tượng cài đặt trên thanh địa chỉ. Khi có mạng, trang tự lấy bản mới nhất.
+
 ## Dữ liệu lưu ở đâu
 
 Dữ liệu **chỉ lưu trong trình duyệt của máy đang dùng** (localStorage). Vì vậy:
 
 - Máy khác, hoặc trình duyệt khác trên cùng máy, sẽ **không thấy** dữ liệu này.
-- Xóa dữ liệu duyệt web thì **mất** bill và báo cáo đã chốt. Trang chưa có nút sao lưu.
+- Xóa dữ liệu duyệt web thì **mất** bill và báo cáo đã chốt. Vì vậy trang **tự lưu file sao lưu về máy mỗi khi bấm Ngày mới**, và có nút **Sao lưu ngay**, **Khôi phục từ file** trong mục Cài đặt. Hãy giữ các file sao lưu cẩn thận.
 - Mỗi người dùng đường link của mình có dữ liệu riêng, không ai xem được dữ liệu của người khác.
 
 ## Đăng lên GitHub Pages
 
-1. Tạo repo mới trên GitHub, tải các file trong thư mục này lên.
+1. Tạo repo mới trên GitHub, tải **tất cả** các file trong thư mục này lên (gồm `index.html`, `manifest.webmanifest`, `sw.js` và 3 file biểu tượng `icon-*.png`). Thiếu file thì chức năng cài như ứng dụng sẽ không chạy.
 2. Vào **Settings, Pages**, chọn nhánh `main`, thư mục gốc, bấm Save.
 3. Chờ khoảng 1 phút, trang mở tại `https://<tên-bạn>.github.io/<tên-repo>/`.
 
